@@ -1,0 +1,27 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Bancos e arquivos de teste locais
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.tmp/
+
+# Harnesses e configurações locais
+.claude/settings.local.json
+.antigravity/
+*.local
+.env
+.env.*
+!.env.example
